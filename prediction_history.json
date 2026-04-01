@@ -1,0 +1,374 @@
+[
+  {
+    "id": 15,
+    "category": "Yahoo",
+    "dataset_name": "AAPL",
+    "model_name": "Yahoo Finance API",
+    "inputs": {
+      "symbol": "AAPL",
+      "open": 246.63,
+      "high": 250.84,
+      "low": 245.51,
+      "volume": 38248670,
+      "prev_close": 248.8
+    },
+    "prediction_value": 246.63,
+    "prediction_label": "USD 246.63",
+    "extra_info": {
+      "change": -2.17,
+      "change_pct": -0.8722,
+      "exchange": "NMS",
+      "52w_high": 288.62,
+      "52w_low": 169.21
+    },
+    "timestamp": "2026-03-31 13:12:40",
+    "date": "2026-03-31",
+    "time": "13:12:40",
+    "day": "Tuesday"
+  },
+  {
+    "id": 14,
+    "category": "Oil",
+    "dataset_name": "WTI",
+    "model_name": "Yahoo Finance API",
+    "inputs": {
+      "symbol": "CL=F",
+      "oil_type": "WTI",
+      "open": 0,
+      "high": 106.86,
+      "low": 100.83,
+      "volume": 74206
+    },
+    "prediction_value": 103.2,
+    "prediction_label": "$103.20",
+    "extra_info": {
+      "prev_close": 102.88
+    },
+    "timestamp": "2026-03-31 13:11:31",
+    "date": "2026-03-31",
+    "time": "13:11:31",
+    "day": "Tuesday"
+  },
+  {
+    "id": 13,
+    "category": "Oil",
+    "dataset_name": "WTI",
+    "model_name": "Yahoo Finance API",
+    "inputs": {
+      "symbol": "CL=F",
+      "oil_type": "WTI",
+      "open": 0,
+      "high": 106.86,
+      "low": 100.83,
+      "volume": 74183
+    },
+    "prediction_value": 103.15,
+    "prediction_label": "$103.15",
+    "extra_info": {
+      "prev_close": 102.88
+    },
+    "timestamp": "2026-03-31 13:11:21",
+    "date": "2026-03-31",
+    "time": "13:11:21",
+    "day": "Tuesday"
+  },
+  {
+    "id": 12,
+    "category": "Yahoo",
+    "dataset_name": "AAPL",
+    "model_name": "Yahoo Finance API",
+    "inputs": {
+      "symbol": "AAPL",
+      "open": 246.63,
+      "high": 250.84,
+      "low": 245.51,
+      "volume": 38248670,
+      "prev_close": 248.8
+    },
+    "prediction_value": 246.63,
+    "prediction_label": "USD 246.63",
+    "extra_info": {
+      "change": -2.17,
+      "change_pct": -0.8722,
+      "exchange": "NMS",
+      "52w_high": 288.62,
+      "52w_low": 169.21
+    },
+    "timestamp": "2026-03-31 13:10:58",
+    "date": "2026-03-31",
+    "time": "13:10:58",
+    "day": "Tuesday"
+  },
+  {
+    "id": 11,
+    "category": "Yahoo",
+    "dataset_name": "AAPL",
+    "model_name": "Yahoo Finance API",
+    "inputs": {
+      "symbol": "AAPL",
+      "open": 246.63,
+      "high": 250.84,
+      "low": 245.51,
+      "volume": 38248670,
+      "prev_close": 248.8
+    },
+    "prediction_value": 246.63,
+    "prediction_label": "USD 246.63",
+    "extra_info": {
+      "change": -2.17,
+      "change_pct": -0.8722,
+      "exchange": "NMS",
+      "52w_high": 288.62,
+      "52w_low": 169.21
+    },
+    "timestamp": "2026-03-31 13:10:40",
+    "date": "2026-03-31",
+    "time": "13:10:40",
+    "day": "Tuesday"
+  },
+  {
+    "id": 10,
+    "category": "Crypto",
+    "dataset_name": "ETHEREUM",
+    "model_name": "Live Fetch",
+    "inputs": {
+      "symbol": "ETHEREUM",
+      "market_cap": 247431618575.57013,
+      "change_24h": 0.42081344768274065
+    },
+    "prediction_value": 2050.36,
+    "prediction_label": "$2,050.3600",
+    "extra_info": {
+      "change_24h": 0.42
+    },
+    "timestamp": "2026-03-31 13:10:18",
+    "date": "2026-03-31",
+    "time": "13:10:18",
+    "day": "Tuesday"
+  },
+  {
+    "id": 9,
+    "category": "Crypto",
+    "dataset_name": "BITCOIN",
+    "model_name": "Live Fetch",
+    "inputs": {
+      "symbol": "BITCOIN",
+      "market_cap": 1345062446956.5137,
+      "change_24h": -0.057643161870493016
+    },
+    "prediction_value": 67247.0,
+    "prediction_label": "$67,247.0000",
+    "extra_info": {
+      "change_24h": -0.06
+    },
+    "timestamp": "2026-03-31 13:10:17",
+    "date": "2026-03-31",
+    "time": "13:10:17",
+    "day": "Tuesday"
+  },
+  {
+    "id": 8,
+    "category": "Stock",
+    "dataset_name": "TSLA",
+    "model_name": "Live Fetch",
+    "inputs": {
+      "symbol": "TSLA",
+      "open": 0,
+      "high": 367.28,
+      "low": 352.14,
+      "volume": 64411027
+    },
+    "prediction_value": 355.28,
+    "prediction_label": "$355.28",
+    "extra_info": {
+      "change_pct": -1.81
+    },
+    "timestamp": "2026-03-31 13:10:15",
+    "date": "2026-03-31",
+    "time": "13:10:15",
+    "day": "Tuesday"
+  },
+  {
+    "id": 7,
+    "category": "Stock",
+    "dataset_name": "AAPL",
+    "model_name": "Live Fetch",
+    "inputs": {
+      "symbol": "AAPL",
+      "open": 0,
+      "high": 250.84,
+      "low": 245.51,
+      "volume": 38248670
+    },
+    "prediction_value": 246.63,
+    "prediction_label": "$246.63",
+    "extra_info": {
+      "change_pct": -0.87
+    },
+    "timestamp": "2026-03-31 13:10:14",
+    "date": "2026-03-31",
+    "time": "13:10:14",
+    "day": "Tuesday"
+  },
+  {
+    "id": 6,
+    "category": "Weather",
+    "dataset_name": "Delhi",
+    "model_name": "OpenWeatherMap",
+    "inputs": {
+      "city": "Delhi",
+      "humidity": 63,
+      "wind_speed": 2.8,
+      "feels_like": 26.4
+    },
+    "prediction_value": 26.5,
+    "prediction_label": "26.5\u00b0C",
+    "extra_info": {
+      "description": "Partly cloudy",
+      "simulated": true
+    },
+    "timestamp": "2026-03-31 13:08:51",
+    "date": "2026-03-31",
+    "time": "13:08:51",
+    "day": "Tuesday"
+  },
+  {
+    "id": 5,
+    "category": "Weather",
+    "dataset_name": "Mumbai",
+    "model_name": "OpenWeatherMap",
+    "inputs": {
+      "city": "Mumbai",
+      "humidity": 65,
+      "wind_speed": 5.5,
+      "feels_like": 28.3
+    },
+    "prediction_value": 28.2,
+    "prediction_label": "28.2\u00b0C",
+    "extra_info": {
+      "description": "Light rain",
+      "simulated": true
+    },
+    "timestamp": "2026-03-31 13:08:51",
+    "date": "2026-03-31",
+    "time": "13:08:51",
+    "day": "Tuesday"
+  },
+  {
+    "id": 4,
+    "category": "Weather",
+    "dataset_name": "Chennai",
+    "model_name": "OpenWeatherMap",
+    "inputs": {
+      "city": "Chennai",
+      "humidity": 80,
+      "wind_speed": 11.8,
+      "feels_like": 30.8
+    },
+    "prediction_value": 30.8,
+    "prediction_label": "30.8\u00b0C",
+    "extra_info": {
+      "description": "Partly cloudy",
+      "simulated": true
+    },
+    "timestamp": "2026-03-31 13:08:51",
+    "date": "2026-03-31",
+    "time": "13:08:51",
+    "day": "Tuesday"
+  },
+  {
+    "id": 3,
+    "category": "Sales",
+    "dataset_name": "Sales \u2014 Electronics",
+    "model_name": "XGBoost (Dedicated)",
+    "inputs": {
+      "category": "Electronics",
+      "region": "East",
+      "amount": 185.35,
+      "quantity": 3,
+      "discount": 0.17
+    },
+    "prediction_value": 464.4453,
+    "prediction_label": "\u20b9464.45",
+    "extra_info": {
+      "actual_profit": 746.99,
+      "error_pct": 37.82
+    },
+    "timestamp": "2026-03-31 13:06:37",
+    "date": "2026-03-31",
+    "time": "13:06:37",
+    "day": "Tuesday"
+  },
+  {
+    "id": 2,
+    "category": "ML/AI",
+    "dataset_name": "kanchana1990/california-real-estate-market-2026",
+    "model_name": "XGBoost",
+    "inputs": {
+      "sub_type": "condo",
+      "listPrice": 1041600.5212392207,
+      "sqft": 1891.538392456219,
+      "stories": 1.454404207003705,
+      "beds": 3.2168768835807566,
+      "baths": 2.503164908384231,
+      "baths_full": 2.1914845685965307,
+      "baths_full_calc": 2.2474804031354982,
+      "garage": 2.3216287990557687,
+      "year_built": 1979.0201941314292,
+      "sanitized_property_summary": "3BD/2BA single-family detached home in a neighborhood. Features a revolutionary, split heat pump heating/cooling, new 200-amp electrical panel, tankless water heater, and charger for your electric vehicle. Bonus structures include an ample tool shed, 1 car garage/ workshop, and parking for up to 5 cars."
+    },
+    "prediction_value": 8.0,
+    "prediction_label": "8",
+    "extra_info": {
+      "problem_type": "classification",
+      "target_col": "type",
+      "timestamp": "2026-03-31 13:05:43"
+    },
+    "timestamp": "2026-03-31 13:05:43",
+    "date": "2026-03-31",
+    "time": "13:05:43",
+    "day": "Tuesday"
+  },
+  {
+    "id": 1,
+    "category": "ML/AI",
+    "dataset_name": "kanchana1990/california-real-estate-market-2026",
+    "model_name": "XGBoost",
+    "inputs": {
+      "dataset": "kanchana1990/california-real-estate-market-2026",
+      "target": "type",
+      "problem_type": "classification",
+      "rows": 9581,
+      "cols": 12,
+      "features": [
+        "sub_type",
+        "listPrice",
+        "sqft",
+        "stories",
+        "beds",
+        "baths",
+        "baths_full",
+        "baths_full_calc",
+        "garage",
+        "year_built"
+      ]
+    },
+    "prediction_value": 0.8988469601677149,
+    "prediction_label": "Accuracy: 89.88%",
+    "extra_info": {
+      "all_scores": {
+        "XGBoost": 0.8988,
+        "LightGBM": 0.8826,
+        "RandomForest": 0.881,
+        "DeepLearning": 0.8517
+      },
+      "best_model": "XGBoost",
+      "problem_type": "classification",
+      "target_col": "type"
+    },
+    "timestamp": "2026-03-31 13:05:36",
+    "date": "2026-03-31",
+    "time": "13:05:36",
+    "day": "Tuesday"
+  }
+]
